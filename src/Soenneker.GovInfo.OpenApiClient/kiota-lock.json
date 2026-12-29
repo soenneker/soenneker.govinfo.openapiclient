@@ -2,7 +2,7 @@
   "descriptionHash": "6F388D79F905C9F472136DC9263FAE603FDE944BDF31200D87BA5F3264E96CA435175EFF1286364EC792D53E4DCF3CDA2CEE9950B05460C159900665206E3A15",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "GovInfoOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.GovInfo.OpenApiClient",
